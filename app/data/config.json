@@ -1,0 +1,74 @@
+{
+  "site": {
+    "lang": "id",
+    "title": "Portofolio",
+    "description": "Website portofolio sederhana, profesional, dan responsif.",
+    "navigation": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Projects",
+        "href": "/projects"
+      }
+    ],
+    "themeToggle": {
+      "light": "Light",
+      "dark": "Dark",
+      "lightAriaLabel": "Aktifkan light mode",
+      "darkAriaLabel": "Aktifkan dark mode"
+    },
+    "labels": {
+      "skills": "Skills",
+      "email": "Email",
+      "github": "GitHub",
+      "techStack": "Tech Stack",
+      "projectNotFound": "Project tidak ditemukan",
+      "imageFallback": "No Image"
+    }
+  },
+  "profile": {
+    "name": "Abi",
+    "role": "Full-Stack Web Developer",
+    "bio": "Saya adalah pengembang web yang fokus pada performa dan arsitektur yang bersih. Berpengalaman dengan ekosistem modern.",
+    "email": "kontak@abi.dev",
+    "github": "https://github.com/abi"
+  },
+  "skills": [
+    "Laravel",
+    "Vue.js",
+    "Go (Golang)",
+    "Next.js",
+    "Tailwind CSS"
+  ],
+  "projects": [
+    {
+      "slug": "siakad-university",
+      "title": "Sistem Informasi Akademik",
+      "description": "Pengembangan sistem informasi akademik universitas dengan integrasi data feeder.",
+      "content": "Proyek ini melibatkan pembuatan arsitektur database yang efisien dan UI yang responsif untuk dosen dan mahasiswa. Dibangun dengan fokus pada kecepatan dan keamanan.",
+      "image": "/images/siakad.jpg",
+      "tech": [
+        "Laravel",
+        "Vue.js",
+        "Tailwind"
+      ]
+    },
+    {
+      "slug": "hospital-web-rebrand",
+      "title": "Website RS Mangusada",
+      "description": "Rebranding dan pengembangan ulang website profil rumah sakit.",
+      "content": "Merombak total tampilan website lama menjadi lebih modern, terstruktur, dan mudah diakses oleh pasien untuk mencari jadwal dokter.",
+      "image": "/images/hospital.jpg",
+      "tech": [
+        "Next.js",
+        "TypeScript"
+      ]
+    }
+  ]
+}
