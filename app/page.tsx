@@ -42,7 +42,7 @@ export default function HomePage() {
       <div className="order-1 flex justify-center lg:order-2 lg:justify-end">
         <div className="relative h-64 w-64 overflow-hidden rounded-2xl border border-zinc-200 shadow-xl shadow-zinc-300/40 transition-all duration-300 hover:scale-105 dark:border-zinc-700 dark:shadow-zinc-900/40 md:h-80 md:w-80">
           <Image
-            src="/images/profile.jpg"
+            src="/images/foto1.jpeg"
             alt={config.profile.name}
             fill
             priority

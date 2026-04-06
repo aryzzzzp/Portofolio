@@ -33,41 +33,41 @@
     }
   },
   "profile": {
-    "name": "Abi",
-    "role": "Full-Stack Web Developer",
-    "bio": "Saya adalah pengembang web yang fokus pada performa dan arsitektur yang bersih. Berpengalaman dengan ekosistem modern.",
-    "email": "kontak@abi.dev",
-    "github": "https://github.com/abi"
+    "name": "Arya",
+    "role": "Technopreneur and business",
+    "bio": "Saya adalah pengembang yang fokus pada performa dan arsitektur yang bersih. Berpengalaman dengan ekosistem modern serta saya adalah orang yang menjalankan bisnis dalam financial and clothes.",
+    "email": "aryasujana@arya.dev",
+    "github": "https://github.com/aryzzzzp"
   },
   "skills": [
-    "Laravel",
-    "Vue.js",
-    "Go (Golang)",
-    "Next.js",
-    "Tailwind CSS"
+    "HTML and CSS",
+    "Vaporista",
+    "Technopreneur",
+    "Management Esport carieer",
+    "UI/UX Designer"
   ],
   "projects": [
     {
-      "slug": "siakad-university",
-      "title": "Sistem Informasi Akademik",
-      "description": "Pengembangan sistem informasi akademik universitas dengan integrasi data feeder.",
-      "content": "Proyek ini melibatkan pembuatan arsitektur database yang efisien dan UI yang responsif untuk dosen dan mahasiswa. Dibangun dengan fokus pada kecepatan dan keamanan.",
-      "image": "/images/siakad.jpg",
+      "slug": "Technopreneur",
+      "title": "Not Financial Advance",
+      "description": "Pemanfaatan teknologi dalam segi financial dan trading.",
+      "content": "Pengembangan teknologi yang saya gunakan untuk memasuki bidang financial dan trading industry",
+      "image": "/images/foto4.jpg",
       "tech": [
-        "Laravel",
-        "Vue.js",
-        "Tailwind"
+        "Cryptocurrency",
+        "Bybit/saham",
+        "Forex"
       ]
     },
     {
-      "slug": "hospital-web-rebrand",
-      "title": "Website RS Mangusada",
-      "description": "Rebranding dan pengembangan ulang website profil rumah sakit.",
-      "content": "Merombak total tampilan website lama menjadi lebih modern, terstruktur, dan mudah diakses oleh pasien untuk mencari jadwal dokter.",
-      "image": "/images/hospital.jpg",
+      "slug": "Busniess",
+      "title": "Business and design",
+      "description": "clothes business and design",
+      "content": "Merombak total tampilan dari brand lama menjadi lebih modern serta merombak website yang lama menjadi lebih terstruktur, terstruktur, dan mudah diakses",
+      "image": "/images/foto3.jpeg",
       "tech": [
-        "Next.js",
-        "TypeScript"
+        "Clothes rebrand",
+        "UI/UX design"
       ]
     }
   ]
